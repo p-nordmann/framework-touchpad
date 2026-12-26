@@ -1,0 +1,10 @@
+Package: framework-touchpad
+Version: 1.0.0
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: Framework Touchpad local build <local@localhost>
+Depends: libc6 (>= 2.34), libgtk-3-0t64 (>= 3.24), libcairo2, libglib2.0-0t64, libinput10 (>= 1.23), python3 (>= 3.10), python3-gi, libglib2.0-bin, gsettings-desktop-schemas, systemd, bash
+Description: Framework 13 Pro touchpad editor for GNOME Wayland
+ GTK desktop app, PixArt 093A:1343 user helper and portable settings.
+ No automatic activation. Run Set up in the app to enable the helper.

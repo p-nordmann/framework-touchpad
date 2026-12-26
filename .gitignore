@@ -1,0 +1,17 @@
+__pycache__/
+graph.png
+framework-touchpad
+bridge.so
+
+# Local settings, portable exports and build output
+personal.ini
+previous.ini
+curve.ini
+unreadable-*.ini
+vertical-factor
+Framework-Setup-*/
+dist/
+*.deb
+*.log
+.env
+.env.*

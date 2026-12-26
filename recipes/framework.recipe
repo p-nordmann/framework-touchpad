@@ -1,0 +1,39 @@
+@recipe framework_install "Framework · Install from USB or repository"
+@about Start in the extracted setup folder. Install the package and enable the per-user helper.
+@jev off
+pwd
+
+# On GNOME 50, sign out after this step and return to the Verify recipe.
+@terminal bash ./setup.sh install
+
+@recipe framework_verify "Framework · Verify the touchpad"
+@about Check the session after login and confirm pointer acceptance.
+/usr/bin/framework-touchpad-ctl status
+
+/usr/bin/framework-touchpad-ctl verify
+
+@recipe framework_edit "Framework · Edit the touchpad curve"
+@about Open the native editor. Close its window to return to the tray.
+@terminal /usr/bin/framework-touchpad
+
+@recipe framework_gentle "Framework · Restore Gentle"
+@about Restore all 34 original points. The scroll step is separate.
+/usr/bin/framework-touchpad-ctl gentle
+
+# Optional vertical scroll factor. Skip this step to keep your current setting.
+/usr/bin/framework-touchpad-ctl scroll 0.25
+
+@recipe framework_undo "Framework · Undo the last pointer change"
+@about Switch back to the previous saved pointer curve.
+/usr/bin/framework-touchpad-ctl undo
+
+@recipe framework_export "Framework · Export portable setup"
+@about Create a new setup folder in Downloads with the saved curve and detected vertical factor.
+/usr/bin/framework-touchpad-ctl export
+
+@recipe framework_restore "Framework · Restore portable settings"
+@about From the exported folder, apply the saved pointer and vertical scroll factor after login.
+@jev off
+pwd
+
+bash ./setup.sh restore

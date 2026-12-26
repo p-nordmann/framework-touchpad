@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Framework Touchpad
+Comment=Tune pointer acceleration and two-finger scrolling
+Exec=/usr/bin/framework-touchpad
+Icon=framework-touchpad
+Terminal=false
+StartupNotify=false
+Categories=Settings;HardwareSettings;
+Keywords=Framework;Trackpad;Touchpad;Mouse;Scrolling;Acceleration;
